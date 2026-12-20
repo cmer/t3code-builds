@@ -1,6 +1,27 @@
 {
   "upstream": "pingdotgg/t3code",
   "track": "stable",
-  "buildLabel": "custom",
-  "branches": []
+  "buildLabel": "cmer custom",
+  "branches": [
+    {
+      "repo": "cmer/t3code",
+      "ref": "feat/its-a-plan-tracker-integration",
+      "enabled": true,
+      "notes": "Native It's a Plan issue tracker support"
+    },
+    {
+      "repo": "cmer/t3code",
+      "ref": "fix-servers-panel-retitled-forks",
+      "enabled": true,
+      "upstreamPr": 46969,
+      "notes": "Keep retitled server forks visible in their thread"
+    },
+    {
+      "repo": "cmer/t3code",
+      "ref": "servers-panel-preview-url",
+      "enabled": false,
+      "excludeCommits": ["422d4ab4"],
+      "notes": "Servers panel preview URLs and T3CODE_SERVER_URL support (disabled pending rebase onto v0.1.17)"
+    }
+  ]
 }
